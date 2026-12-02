@@ -397,7 +397,9 @@ SHELL = """<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title id="meta-title">{title}</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{base}favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{base}assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="{base}assets/apple-touch-icon.png">
   <meta id="meta-desc" name="description" content="{desc}">
   <link rel="canonical" href="{canonical}">
   <link rel="stylesheet" href="{base}css/style.css">
